@@ -1,0 +1,26 @@
+BANK API HOMEWORK - LEEZA
+========================
+
+1. /auth (Leeza)
+{
+  "message": "Authenticated",
+  "name": "Leeza",
+  "bank_balance": 1000.0
+}
+
+2. /bank-transfer (Leeza → Ali: 100)
+{
+  "message": "Transfer successful",
+  "sender_new_balance": 100,
+  "receiver_new_balance": 1900
+}
+
+3. /auth (Ali again)
+{
+  "message": "Authenticated",
+  "name": "Ali",
+  "bank_balance": 1900.0
+}
+
+Amount successfully added to receiver!
+API tested via http://127.0.0.1:8000/docs
